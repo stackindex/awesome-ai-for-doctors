@@ -75,6 +75,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 - [AMBOSS](https://www.amboss.com/us) - Pairs an AI learning mode with a medical reference library and exam question bank.
 - [Full Code](https://fullcodemedical.com/) - Lets learners interview simulated patients and ask a tutor about the case.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Provides an open 15-language clinical reference directory, 5 Agent Skills, a zero-auth Remote MCP server, and 41 browser-based clinical calculators.
 - [SimX](https://www.simxvr.com/) - Uses AI to automate parts of multiplayer clinical scenarios in virtual reality.
 
 ## Contributing
